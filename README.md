@@ -28,5 +28,10 @@ Computer Science student at **IFMA**, focused on systems, networking and securit
 | [#85](https://github.com/Forte-Tecnologias/portal-cursos-feedback/issues/85) | No rate limiting on course enrolment key validation | Fixed |
 
 
-<p align="center"><img src="https://streak-stats.demolab.com?user=morgana-boop&theme=tokyonight&hide_border=true"/></p>
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=8A2BE2&height=120&section=footer"/></p>
+
+### GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.anuraghazra1.vercel.app/api?username=morgana-boop&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats"/>
+  <img height="165" src="https://streak-stats.demolab.com?user=morgana-boop&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+</p>
