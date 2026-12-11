@@ -1,12 +1,10 @@
-<img width="100%" src="./assets/badges.svg" alt="mode: hunting | bugs found: 5 | reports fixed: 2 | scope: web security"/>
-
 ```diff
 @@./hunt.sh @@
-- [FOUND] m███████████.com.br ..... Session Not Invalidated on Logout .. [OPEN]
-- [FOUND] m███████████.com.br ..... BOLA in API ........................ [OPEN]
-- [FOUND] m███████████.com.br ..... IDOR acess control ................. [OPEN]
-+ [FOUND] i███████████.com.br ..... Stored HTML Injection .............. [FIXED]
-+ [FOUND] i███████████.com.br ..... No Rate Limiting (enrol key) ....... [FIXED]
+- [FOUND] m***********.com.br ..... Session Not Invalidated on Logout .. [OPEN]
+- [FOUND] m***********.com.br ..... BOLA in API ........................ [OPEN]
+- [FOUND] m***********.com.br ..... IDOR acess control ................. [OPEN]
++ [FOUND] i***********.com.br ..... Stored HTML Injection .............. [FIXED]
++ [FOUND] i***********.com.br ..... No Rate Limiting (enrol key) ....... [FIXED]
 ```
 
 ### About
