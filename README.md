@@ -1,4 +1,13 @@
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=8A2BE2&center=true&vCenter=true&width=700&lines=I+build+things.;I+break+things.;I+find+why+they+break.;Sometimes+I+fix+them."/></p>
+<img width="100%" src="./assets/badges.svg" alt="mode: hunting | bugs found: 2 | reports fixed: 2 | scope: web security"/>
+
+```diff
+@@./hunt.sh @@
+- [FOUND] m███████████.com.br ..... Session Not Invalidated on Logout .. [OPEN]
+- [FOUND] m███████████.com.br ..... BOLA in API ........................ [OPEN]
+- [FOUND] m███████████.com.br ..... IDOR acess control ................. [OPEN]
++ [FOUND] i███████████.com.br ..... Stored HTML Injection .............. [FIXED]
++ [FOUND] i███████████.com.br ..... No Rate Limiting (enrol key) ....... [FIXED]
+```
 
 ### About
 Computer Science student at **IFMA**, focused on systems, networking and security. Arch Linux is my daily driver and lab.
