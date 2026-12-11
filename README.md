@@ -1,4 +1,4 @@
-<img width="100%" src="./assets/badges.svg" alt="mode: hunting | bugs found: 2 | reports fixed: 2 | scope: web security"/>
+<img width="100%" src="./assets/badges.svg" alt="mode: hunting | bugs found: 5 | reports fixed: 2 | scope: web security"/>
 
 ```diff
 @@./hunt.sh @@
